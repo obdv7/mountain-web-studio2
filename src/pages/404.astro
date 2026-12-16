@@ -2,22 +2,29 @@
 /*
   Página 404: se muestra cuando alguien abre una dirección que no existe.
 */
-import Layout from "../layouts/Layout.astro";
-import Contenedor from "../components/ui/Contenedor.astro";
-import Boton from "../components/ui/Boton.astro";
 ---
 
-<Layout title="Página no encontrada · Mountain Web Studio">
-  <section class="py-24 md:py-32">
-    <Contenedor>
-      <p class="text-sm tracking-widest text-texto-suave uppercase">Error 404</p>
-      <h1 class="mt-4 text-5xl md:text-7xl">Esta página no existe</h1>
-      <p class="mt-6 max-w-xl text-lg text-texto-suave">
-        La dirección está mal escrita o la página ya no está.
-      </p>
-      <div class="mt-10">
-        <Boton href="/">Volver al inicio</Boton>
-      </div>
-    </Contenedor>
-  </section>
-</Layout>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Página no encontrada · Resultados UIDE</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style is:inline>
+      @font-face{font-family:Anton;src:url(/fuentes/anton-400.woff2) format("woff2");font-display:swap}
+      html{background:#0b0b0a;color:#e6e0d2;font-family:system-ui,sans-serif}
+      main{max-width:80rem;margin:0 auto;padding:8rem 1.5rem}
+      p{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:#9c9586}
+      h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2.5rem,8vw,5rem);margin:1rem 0 2rem}
+      a{color:#0b0b0a;background:#efe8d8;padding:.9rem 1.5rem;text-decoration:none;display:inline-block}
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>Error 404</p>
+      <h1>Esta página no existe</h1>
+      <a href="/">Volver a los resultados</a>
+    </main>
+  </body>
+</html>
